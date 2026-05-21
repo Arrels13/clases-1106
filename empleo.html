@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de empleo</title>
+</head>
+<body>
+
+    <h1>Formulario de empleo</h1>
+
+    <form action"" method="post">
+        <label>Nombre(s): <input type="text" name="nombre(s)" required></label><br><br>
+        <label>Apellidos: <input type="text" name="apellidos" required></label><br><br>
+        <label>Correo: <input type="text" name="correo" required></label><br><br>
+
+        <label>Fecha de disponibilidad: <input type="date" name="fecha"></label><br><br>
+
+        <label>Años de experiencia:
+            <input type="number" name="experiencia" min="0" max="50">
+            </label><br><br>
+
+        <label>Lenguajes de programación (selecciona al menos 3):</label><br>
+        <input type="checkbox" name="lenguaje" value="html">HTML<br><br>
+        <input type="checkbox" name="lenguaje" value="ccs">CSS<br><br>
+        <input type="checkbox" name="lenguaje" value="javascript">Javasccript<br><br>
+        <input type="checkbox" name="lenguaje" value="python">Python<br><br>
+
+        <label>Carta de presentación:</label><br>
+        <textarea name="carta" rows="4" cols="50" placeholder="Escribe aquí tu presentación"></textarea><br><br>
+
+        <button type="submit">Enviar solicitud</button>
+        
+    </form>
+    
+</body>
+</html>

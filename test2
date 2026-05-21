@@ -1,0 +1,51 @@
+function interpretarRadar(numero) {
+    
+    if (!/^\d{4}$/.test(numero)) {
+        return "❌ Error: El número ingresado no es válido. Debe tener 4 dígitos.";
+    }
+
+    
+    let d1 = parseInt(numero[0]);
+    let d2 = parseInt(numero[1]);
+    let d3 = parseInt(numero[2]);
+    let d4 = parseInt(numero[3]);
+
+    
+    let estado = (d1 % 2 === 0) ? "✅ Hay una aeronave en el aire" : "❌ No hay aeronave en el aire";
+
+    
+    let tipos = {
+        1: "Avión militar",
+        2: "Avión civil de carga",
+        3: "Avión civil de pasajeros",
+        4: "Aeronave sin permiso",
+        5: "Aeronave de supertransporte",
+        6: "Aeronave enemiga",
+        7: "Avión mixto",
+        8: "Helicóptero",
+        9: "Globo aerostático",
+        0: "Dirigible"
+    };
+    let tipo = tipos[d2] || "Tipo desconocido";
+
+    
+    let distancia = d3 + " km";
+
+    
+    let direccion;
+    if (d4 === 0 || d4 === 1) direccion = "Norte";
+    else if (d4 === 2 || d4 === 3) direccion = "Sur";
+    else if (d4 === 4 || d4 === 5) direccion = "Oriente";
+    else if (d4 === 6 || d4 === 7) direccion = "Occidente";
+    else if (d4 === 8 || d4 === 9) direccion = "Desconocido";
+
+    
+    return `📡 Interpretación del radar:
+${estado}
+🛩️ Tipo de aeronave: ${tipo}
+📏 Distancia: ${distancia}
+🧭 Dirección: ${direccion}`;
+}
+
+
+console.log(interpretarRadar("2834"));
